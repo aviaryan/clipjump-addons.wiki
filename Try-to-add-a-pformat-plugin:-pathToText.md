@@ -20,7 +20,7 @@ plugin_pformat_pathToText(zin){
 	
 	if (zCS != "[" TXT.TIP_text "]")
 	{
-		zin_copy := zin , STORE.ClipboardChanged := 1
+		zin_copy := zin , STORE.ClipboardChanged := 0
 		return zin_copy
 	}
 	else return zin
