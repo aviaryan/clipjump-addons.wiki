@@ -1,5 +1,9 @@
 ## simple script for convert file/folder path to text if clipformat is not [TXT.TIP_text]
 
+__NOTICE:__
+
+This convert __WILL__ change type of item in clipbord !
+
 just save below scripts into:
 
 `[Clipjump]\plugins\pformat.pathToText.ahk`
