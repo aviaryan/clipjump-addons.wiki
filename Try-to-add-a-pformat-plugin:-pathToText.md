@@ -2,7 +2,7 @@
 
 __NOTICE:__
 
-This convert __WILL__ change type of item in clipbord !
+This convert __WILL__ changes type of item in clipbord !
 
 just save below scripts into:
 
